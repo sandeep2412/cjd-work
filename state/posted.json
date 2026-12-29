@@ -519,6 +519,14 @@
   "queue-2026-12-28/yt-video-2026-12-28": {
    "at": "2026-12-28T18:00+05:30",
    "link": "https://youtu.be/DG5KFtdooNw"
+  },
+  "queue-2026-12-29/ig-reel-2026-12-29": {
+   "at": "2026-12-29T09:02+05:30",
+   "link": "https://www.instagram.com/reel/DhhHjeePF_M/"
+  },
+  "queue-2026-12-29/yt-short-2026-12-29": {
+   "at": "2026-12-29T09:02+05:30",
+   "link": "https://youtu.be/lu78_ZeOA3M"
   }
  },
  "failed": {
