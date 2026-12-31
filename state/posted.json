@@ -551,6 +551,10 @@
   "queue-2026-12-31/yt-short-2026-12-31": {
    "at": "2026-12-31T09:02+05:30",
    "link": "https://youtu.be/GTvSL56Qwkg"
+  },
+  "queue-2026-12-31/yt-video-2026-12-31": {
+   "at": "2026-12-31T18:00+05:30",
+   "link": "https://youtu.be/CsTOfl3bqJ8"
   }
  },
  "failed": {
