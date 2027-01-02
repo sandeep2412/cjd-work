@@ -575,6 +575,10 @@
   "queue-2027-01-02/yt-short-2027-01-02": {
    "at": "2027-01-02T09:01+05:30",
    "link": "https://youtu.be/Jesx0z9LpDw"
+  },
+  "queue-2027-01-02/yt-video-2027-01-02": {
+   "at": "2027-01-02T18:00+05:30",
+   "link": "https://youtu.be/bklmMklHFaM"
   }
  },
  "failed": {
